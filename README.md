@@ -1,6 +1,6 @@
 # DIO Agent na Prática
 
-Desafio de Projeto da [DIO](https://dio.me): configure o [DIO Agent](https://github.com/digitalinnovationone/dio-agent) e use as skills dele para estudar, praticar e planejar a sua carreira.
+
 
 ## Como fazer
 
@@ -74,24 +74,64 @@ Objetivo: [tirar uma ideia do papel].
 
 ## Minha entrega
 
-Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada passo, sem dados pessoais.
+
 
 ### Configure
 
-_Cole o print do DIO Agent se apresentando._
+Sou o **DIO Agent**, seu mentor de estudos em tecnologia. Posso te ajudar a entender o que um desafio da DIO pede, descobrir onde você travou e praticar até conseguir explicar sua própria solução.
+
+- **Desafio de Código:** se você travar em Python, começamos com um exemplo simples e vamos por uma dica de cada vez. Posso revisar sua tentativa e te ajudar a testar a lógica.
+- **Desafio de Projeto:** ajudo a dividir o projeto em etapas, escolher o que construir primeiro e documentar sua entrega no GitHub. Num projeto de automação, por exemplo, podemos começar desenhando o fluxo de uma ordem de serviço.
+- **Desafio Criativo:** ajudo você a escrever e testar instruções para a IA. Podemos comparar as respostas de dois *prompts* e entender o que fez um deles funcionar melhor.
+
+Como você está começando, podemos usar exemplos da sua rotina administrativa, como prazos, planilhas e documentos, para entender os conceitos.
+
+**Qual desafio ou atividade da DIO você está fazendo agora?**
 
 ### Estudar
 
-_Cole o print da explicação._
+Uma **skill** é um guia que ensina o agente de IA a realizar uma tarefa específica. Você pode pensar nela como um **procedimento de trabalho** que o agente consulta sempre que precisa fazer aquela tarefa.
+
+**Exemplo no trabalho administrativo:** imagine uma skill chamada **Conferir ordens de serviço**. O guia orienta o agente a:
+
+1. Conferir se cada ordem tem número, prazo e status.
+2. Marcar como atrasada toda ordem que ainda está aberta e cujo prazo já passou.
+3. Sinalizar os campos vazios para você conferir.
+4. Gerar um resumo das pendências.
+
+Se você disser **“Revise as ordens desta semana”**, essa é a tarefa do momento. A **skill** guarda o passo a passo que o agente pode reutilizar na semana seguinte.
+
+**Qual regra da sua rotina administrativa você colocaria nessa skill?**
 
 ### Praticar
 
-_Cole o print da dica que destravou você._
+você já escreveu a linha do acumulador. Para concluir o desafio, complete a linha do for com o range que você identificou.
+total = 0
+
+for numero in range(1, 11):
+    total = total + numero
+
+print(total)
+Saída esperada: 55
+
+O que aprendi: Usei range para percorrer os números de 1 a 10. A cada volta, somei o número atual ao acumulador e, ao final, exibi o total.
 
 ### Planejar
 
-_Cole o print do seu plano de estudos._
+## Plano de 4 semanas — Inteligência Artificial na Prática (DIO)
+
+**Ritmo:** 2 h por dia, de segunda a sexta · **40 h no total**, incluindo prática.  
+**Objetivo:** concluir a formação e montar um projeto de portfólio para vagas remotas de **Analista de Processos e Automação Júnior** no Brasil.
+
+| Semana | Foco | Atividade prática | Meta semanal |
+|---|---|---|---|
+| **1** | Entendendo a IA Que Você Já Usa | Mapeie no Excel como você confere ordens de serviço. Anote os dados, as regras e as exceções. | Concluir o módulo 1 e documentar uma rotina. |
+| **2** | Prompt e Contexto: Pedindo Bem à IA | Teste duas instruções para resumir pendências de 5 ordens fictícias. Compare as respostas com a planilha. | Concluir o módulo 2 e guardar a instrução que melhor preservou os dados. |
+| **3** | Seu Primeiro Assistente e o Próximo Passo | Use o DIO Agent para planejar um assistente que sinalize atrasos e campos vazios. Teste as regras com exemplos. | Concluir o módulo 3 e entregar o projeto da formação. |
+| **4** | Projeto de portfólio: automação sem código | Monte um fluxo no n8n que leia a planilha, identifique pendências e gere um resumo para revisão. | Testar 4 casos e publicar no GitHub o fluxo, as regras e os resultados. |
+
+**Rotina diária:** 40 min de aula, 60 min de prática e 20 min para registrar o aprendizado. Se estiver inscrita, você pode usar a **Meta de Estudo** da DIO para acompanhar o ritmo. [Grade oficial da formação](https://www.dio.me/formacao-inteligencia-artificial-na-pratica)
 
 ### Como foi para você
 
-_Conte em poucas linhas como foi usar o DIO Agent pela primeira vez._
+No projeto DIO Agent na Prática, configurei e usei um agente de IA pela primeira vez. Aprendi como as instruções e as skills orientam o agente, pratiquei lógica em Python com dicas passo a passo e montei um plano de estudos para aplicar IA e automação às rotinas administrativas que já conheço.
